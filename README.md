@@ -1,5 +1,4 @@
 # ATP6V1E1-Particle-Analysis
-
 This is the finalized, high-detail protocol. It combines your specific workflow with the scientific justification required for a biotechnology lab report. This is designed to be copy-pasted directly into your assignment or repository.
 
 ---
